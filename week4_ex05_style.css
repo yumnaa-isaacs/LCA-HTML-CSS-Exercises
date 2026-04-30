@@ -1,0 +1,44 @@
+/* Navigation Bar */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color:#333;
+    padding: 15px;
+    text-align: center;
+
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+
+}
+/* Page styling*/
+body {
+    font-family: Arial, sans-serif;
+    margin-top: 80px; /* space for fixed nav */
+    text-align: center;
+
+}
+/* Headings */
+h1 {
+    color: #2c3e50;
+    font-size: 24px;
+
+}
+h2 {
+    color: #2c3e50;
+    font-size: 20px;
+
+}
+/*Blog posts*/
+.post {
+    max-width:800px;
+    margin: 20px auto;
+
+}
+/* Links */
+a {
+    color: #3498db;
+}
